@@ -1,0 +1,32 @@
+# ==========================================================
+# PROGRAM 4 : CONTROL FLOW DENGAN MENU
+# Program sederhana menggunakan control flow
+# ==========================================================
+
+print("\n=== PROGRAM MENU SEDERHANA ===")
+
+while True:
+
+    print("\nMenu:")
+    print("1. Hitung Penjumlahan")
+    print("2. Hitung Perkalian")
+    print("3. Keluar")
+
+    pilihan = input("Pilih menu (1/2/3): ")
+
+    if pilihan == "1":
+        a = int(input("Masukkan angka pertama: "))
+        b = int(input("Masukkan angka kedua: "))
+        print("Hasil penjumlahan:", a + b)
+
+    elif pilihan == "2":
+        a = int(input("Masukkan angka pertama: "))
+        b = int(input("Masukkan angka kedua: "))
+        print("Hasil perkalian:", a * b)
+
+    elif pilihan == "3":
+        print("Terima kasih telah menggunakan program")
+        break
+
+    else:
+        print("Pilihan tidak tersedia")

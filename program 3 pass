@@ -1,0 +1,15 @@
+# ==========================================================
+# PROGRAM 3 : PASS
+# Pass digunakan sebagai placeholder
+# ==========================================================
+
+print("\n=== PROGRAM PASS ===")
+
+for i in range(1, 11):
+
+    if i == 5:
+        pass
+    else:
+        print("Nilai:", i)
+
+print("Program pass selesai")

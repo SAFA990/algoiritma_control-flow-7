@@ -1,0 +1,23 @@
+# ==========================================================
+# PROGRAM 1 : BREAK
+# Break digunakan untuk menghentikan perulangan
+# ==========================================================
+
+print("=== PROGRAM BREAK ===")
+
+while True:
+
+    angka = int(input("Masukkan angka (0 untuk berhenti): "))
+
+    if angka == 0:
+        print("Program dihentikan")
+        break
+
+    if angka < 0:
+        print("Angka tidak boleh negatif")
+    else:
+        print("Angka yang dimasukkan:", angka)
+
+print("Program break selesai")
+
+

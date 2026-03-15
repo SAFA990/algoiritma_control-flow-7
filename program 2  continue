@@ -1,0 +1,16 @@
+# ==========================================================
+# PROGRAM 2 : CONTINUE
+# Continue digunakan untuk melewati iterasi tertentu
+# ==========================================================
+
+print("\n=== PROGRAM CONTINUE ===")
+
+for i in range(1, 21):
+
+    # jika angka genap dilewati
+    if i % 2 == 0:
+        continue
+
+    print("Angka ganjil:", i)
+
+print("Program continue selesai")
